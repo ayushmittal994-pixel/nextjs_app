@@ -1,0 +1,17 @@
+// //use server for this
+// Fetch data ✅
+// SEO ✅
+// Database queries ✅
+// Backend logic ✅
+// Generate page ✅
+// Authentication checks ✅
+// metadata ✅
+
+// Use Client for:
+
+// Button click ✅
+// useState ✅
+// useEffect ✅
+// localStorage ✅
+// Typing input ✅
+// Browser APIs ✅
